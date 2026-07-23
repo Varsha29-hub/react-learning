@@ -1,0 +1,9 @@
+.header{
+    background-color: teal;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .btn{
+    background-color: yellow;
+}

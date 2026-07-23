@@ -1,0 +1,10 @@
+*{
+  background-color: black;
+  color: white;
+}
+button{ 
+  background-color: thistle;
+  color: black;
+  font-size: 100px;
+  width: fit-content;
+}

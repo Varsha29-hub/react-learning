@@ -1,0 +1,42 @@
+*{
+  margin: 0;
+  padding:0;
+  box-sizing: border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+body{
+  background-color: black;
+  color:white
+}
+parent{
+ display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  gap:20px;
+}
+.cards{
+  width: 350px;
+  text-align: center;
+  border: 1px solid white;
+  margin:20px;
+  padding: 10px;
+  border-radius: 20px;
+  background-color: #222;
+}
+
+.cards img{
+  height:140px;
+  width: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+
+}
+
+.cards p{
+  margin: 20px 0;
+}
+.cards button{
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+}
